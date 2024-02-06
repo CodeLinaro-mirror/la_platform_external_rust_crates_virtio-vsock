@@ -1,3 +1,30 @@
+# Upcoming
+
+# v0.5.0
+
+## Changes
+
+- Update vm-memory from 0.13.1 to 0.14.0.
+- Update virtio-queue from 0.10.0 to 0.11.0.
+
+# v0.4.0
+
+Mostly identical to v0.3.2, which was incorrectly published as minor release.
+
+## Changes
+
+- Update virtio-queue from 0.9.1 to 0.10.0 (same minor/major problems)
+
+# v0.3.2 - yanked
+
+This version got yanked. It should have been a major release. The vm-memory
+dependency - which received a major bump - is part of the public interface.
+
+## Changes
+
+- Update vm-memory from 0.12.0 to 0.13.1.
+- Update virtio-queue from 0.9.0 to 0.9.1.
+
 # v0.3.1
 
 ## Changes
