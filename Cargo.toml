@@ -12,7 +12,7 @@
 [package]
 edition = "2021"
 name = "virtio-vsock"
-version = "0.3.1"
+version = "0.5.0"
 authors = [
     "rust-vmm community",
     "rust-vmm AWS maintainers <rust-vmm-maintainers@amazon.com>",
@@ -28,20 +28,20 @@ repository = "https://github.com/rust-vmm/vm-virtio"
 resolver = "1"
 
 [dependencies.virtio-bindings]
-version = "0.2.1"
+version = "0.2.2"
 
 [dependencies.virtio-queue]
-version = "0.9.0"
+version = "0.11.0"
 
 [dependencies.vm-memory]
-version = "0.12.0"
+version = "0.14.0"
 
 [dev-dependencies.virtio-queue]
-version = "0.9.0"
+version = "0.11.0"
 features = ["test-utils"]
 
 [dev-dependencies.vm-memory]
-version = "0.12.0"
+version = "0.14.0"
 features = [
     "backend-mmap",
     "backend-atomic",
