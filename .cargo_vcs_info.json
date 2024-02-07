@@ -1,6 +1,6 @@
 {
   "git": {
-    "sha1": "854e098e4871f2ea487b1853bc21f02d6c1e8057"
+    "sha1": "d219302978ddaee67bd341433e8ac219da0302b8"
   },
-  "path_in_vcs": "crates/devices/virtio-vsock"
+  "path_in_vcs": "virtio-vsock"
 }
